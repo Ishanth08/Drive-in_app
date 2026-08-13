@@ -1,0 +1,6 @@
+{
+  "name": "Drive-Through Restaurant Ordering UI",
+  "description": "A fast, intuitive drive-through restaurant ordering application with interactive menu customization, dynamic cart management, lane selection, and order progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
